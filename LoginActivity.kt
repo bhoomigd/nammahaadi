@@ -1,4 +1,4 @@
-package com.bhoomi.nammahaadi
+package com.nammahaadi.app.auth
 
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
@@ -7,6 +7,9 @@ class LoginActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContentView(R.layout.activity_login)
+    }
+
+    fun validateUser(email: String, password: String): Boolean {
+        return email.isNotEmpty() && password.length >= 6
     }
 }
